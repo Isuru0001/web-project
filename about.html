@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - IMATHS</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+    <!-- Logged-In Navigation Bar -->
+    <header class="navbar">
+        <a href="dashboard.html" class="logo-link">
+            <div class="logo-badge">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#4E2A38"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+                <span>IMATHS</span>
+            </div>
+            <div class="logo-tagline">LEARN • GROW • SUCCEED</div>
+        </a>
+
+        <nav class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="courses.html">Classes & Courses</a>
+            <a href="about.html" class="active">About Us</a>
+            <a href="timetable-pay.html">Timetable & Pay</a>
+        </nav>
+
+        <a href="index.html" class="login-btn">Logout</a>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <span class="subtitle">ABOUT IMATHS ACADEMY</span>
+        <h2>Guiding Sri Lankan Students to <span>O/L Excellence</span></h2>
+        <p>Dedicated to making Ordinary Level Mathematics simple, logical, and enjoyable.</p>
+    </section>
+
+    <div class="container">
+        <div class="grid-2" style="margin-bottom: 24px;">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="Mathematics Lecture" class="card-photo">
+                <span class="badge">Our Mission</span>
+                <h3>Empowering Every O/L Student</h3>
+                <p>Founded in Sri Lanka, IMATHS focuses exclusively on G.C.E. Ordinary Level Mathematics (Sinhala & English Medium). Over 85% of our students achieve 'A' and 'B' passes every year through structured theory tutes and weekly paper classes.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=800&q=80" alt="Chief Maths Tutor" class="card-photo">
+                <span class="badge">Chief Lecturer</span>
+                <h3>Mr. Nuwan Jayawardena (B.Sc. Hons)</h3>
+                <p>With over 12 years of experience teaching G.C.E. O/L Mathematics in Colombo and Gampaha, Mr. Jayawardena specializes in simplifying tough Geometry and Algebra concepts for students of all levels.</p>
+            </div>
+        </div>
+
+        <!-- Member 4 CRUD: Student Reviews -->
+        <h2 class="section-title">Student & Parent Reviews</h2>
+        <div class="form-box">
+            <h3>Share Your Feedback</h3>
+            <form id="review-form">
+                <input type="hidden" id="review-edit-index" value="-1">
+                <div class="form-grid">
+                    <input type="text" id="reviewer-name" placeholder="Your Name (e.g., Sithumi Silva)" required>
+                    <input type="text" id="reviewer-school" placeholder="School / Batch (e.g., Grade 11 Batch)" required>
+                    <input type="text" id="reviewer-comment" placeholder="Your Feedback on IMATHS..." required>
+                </div>
+                <button type="submit" id="review-btn" class="btn-primary">Post Review</button>
+            </form>
+        </div>
+
+        <div id="review-list"></div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 IMATHS Sri Lanka - G.C.E. O/L Mathematics Academy. All Rights Reserved.</p>
+    </footer>
+
+    <script src="about.js"></script>
+</body>
+</html>
