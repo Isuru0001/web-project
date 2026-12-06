@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - IMATHS</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<!-- Logged-In Navigation Bar -->
+<header class="navbar">
+    <a href="dashboard.html" class="logo-link">
+        <div class="logo-badge">
+            <img src="imathslog.jpeg" width="100px" height="50px" >
+        </div>
+        <div class="logo-tagline">LEARN • GROW • SUCCEED</div>
+    </a>
+
+    <nav class="nav-links">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="courses.html">Classes & Courses</a>
+        <a href="about.html">About Us</a>
+        <a href="timetable-pay.html">Timetable & Pay</a>
+    </nav>
+
+    <a href="index.html" class="login-btn">Logout</a>
+</header>
+
+<!-- Page Banner -->
+<section class="page-banner">
+    <span class="subtitle">STUDENT PORTAL • ID: IM-2026-104</span>
+    <h2>Welcome, <span id="student-display">Kasun Perera</span></h2>
+    <p>Track your O/L Mathematics paper marks, attendance, and weekly revision goals.</p>
+</section>
+
+<div class="container">
+    <!-- Quick Summary Cards -->
+    <div class="grid-3" style="margin-bottom: 24px;">
+        <div class="card">
+            <span class="badge">Active Batch</span>
+            <h3>Grade 11 O/L Theory & Revision</h3>
+            <p>Attendance: <strong>94% (16/17 Classes)</strong></p>
+        </div>
+        <div class="card">
+            <span class="badge">Average Score</span>
+            <h3>82% (Grade A)</h3>
+            <p>Based on last 4 O/L Model Papers</p>
+        </div>
+        <div class="card">
+            <span class="badge">Next Exam</span>
+            <h3>2026 O/L Target Paper 05</h3>
+            <p>Sunday, 8:30 AM - Main Hall</p>
+        </div>
+    </div>
+
+    <!-- Hardcoded Paper Marks Table -->
+    <h2 class="section-title">My O/L Maths Paper Marks</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>Paper / Test Name</th>
+            <th>Part I (40)</th>
+            <th>Part II (60)</th>
+            <th>Total (%)</th>
+            <th>Grade</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Model Paper 01 - Algebra & Graphs</td>
+            <td>32</td>
+            <td>46</td>
+            <td>78%</td>
+            <td><strong>A</strong></td>
+        </tr>
+        <tr>
+            <td>Model Paper 02 - Geometry & Circles</td>
+            <td>30</td>
+            <td>42</td>
+            <td>72%</td>
+            <td><strong>B</strong></td>
+        </tr>
+        <tr>
+            <td>2024 G.C.E. O/L Past Paper</td>
+            <td>36</td>
+            <td>50</td>
+            <td>86%</td>
+            <td><strong>A</strong></td>
+        </tr>
+        </tbody>
+    </table>
+
+    <!-- Member 3 CRUD: Personal Study & Homework Planner -->
+    <h2 class="section-title">My O/L Study & Homework Tasks</h2>
+    <div class="form-box">
+        <h3>Add Study Goal / Homework</h3>
+        <form id="task-form">
+            <input type="hidden" id="task-edit-index" value="-1">
+            <div class="form-grid">
+                <input type="text" id="task-topic" placeholder="Topic (e.g., Trigonometry Past Papers)" required>
+                <input type="text" id="task-due" placeholder="Target Day (e.g., Friday)" required>
+                <select id="task-status">
+                    <option value="Pending">Pending</option>
+                    <option value="Completed">Completed</option>
+                </select>
+            </div>
+            <button type="submit" id="task-btn" class="btn-primary">Add Task</button>
+        </form>
+    </div>
+
+    <div id="task-list"></div>
+</div>
+
+<footer class="footer">
+    <p>© 2026 IMATHS Sri Lanka - G.C.E. O/L Mathematics Academy. All Rights Reserved.</p>
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
