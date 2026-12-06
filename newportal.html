@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="newportal.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+</head>
+<body>
+	<div class="nav-section">
+        <div class="logo">
+            <img src="class3.jpg" alt="logo image">
+            <p>LERN.GROW.SUCCES</p>
+        </div>
+        <div class="nav-list">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="courses.html">Classes & Courses</a>
+            <a href="about.html">About Us</a>
+            <a href="newportal.html">Login & Timetable & Pay</a>
+        </div>
+        <div class="logout">
+        <a href="index.html">Logout</a>
+        </div>
+    </div>
+    <div class="about-section">
+        <h3>IMATHS STUDENT SERVICES</h3>
+        <h2>Student Login, Timetable & <span>Online Payment</span></h2>
+        <p>Sign in to your account, view weekly O/L Mathematics class times, and pay monthly class fees online.</p>
+    </div>
+    <div class="containar">
+        <h1>1.Student Login & New Registration</h1>
+    <div class="contain">
+        <div class="contain1">
+            <h2>Existing Student Login</h2>
+            <p>Demo Credentials:<span>isuru1234@gmail.com</span> | Password:<span>1234</span></p>
+            <label for="email">Student Email or ID</label>
+            <input type="email" placeholder="isuru1234@gmail.com" id="email">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password">
+            <button type="submit">Login to Student Dashbord</button>
+        </div>
+        <div class="contain2">
+            <h2>New O/L Student Registraion</h2>
+            <p>Create a new student account to register for Grade 10 & 11 classes</p>
+            <div class="subcontain1">
+                <div class="name">
+                <label for="name">Full Name</label>
+                <input type="text" placeholder="e.g:-Isuru Udayanga" id="name" required>
+                </div>
+                <div class="select">
+                    <label for="grade">Grade</label>
+                    <select id="grade" required>
+                    <option>Grade 11</option>
+                    <option>Grade 10</option>
+                    <option>Grade 9</option>
+                    <option>Grade 8</option> 
+                    <option>Grade 7</option>
+                    <option>Grade 6</option>
+                </select>  
+                </div>
+                    
+            </div>
+            <div class="subcontain2">
+                <div class="email-">
+                     <label for="email-add">Email Address</label>
+                     <input type="email" id="email-add" placeholder="isuru1234@gmail.com">
+                
+                    <label for="password-add">Create password</label>
+                    <input type="password" id="password-add" placeholder="Enter Password">
+                </div>
+               
+            </div>
+            <button type="submit">Register & Enter Dashboard</button>
+        </div>
+    </div>    
+    <div class="table">
+        <h2>2.Weekly O/L Maths Class Timetable</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Time</th>
+                    <th>Class / Seminar</th>
+                    <th>Hall / Mode</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Wednesday</strong></td>
+                    <td>3:30 PM - 6:30 PM</td>
+                    <td>Grade 10</td>
+                    <td>Hall & Online</td>
+                </tr>
+                <tr>
+                    <td><strong>Friday</strong></td>
+                    <td>3:30 PM - 5:30 PM</td>
+                    <td>Grade 9</td>
+                    <td>Hall & Online </td>
+                </tr>
+                <tr>
+                    <td><strong>Saturday</strong></td>
+                    <td>8:00 AM - 10:30 AM</td>
+                    <td>Grade 11</td>
+                    <td>Hall & Online</td>
+                </tr>
+                <tr>
+                    <td><strong>Sunday</strong></td>
+                    <td>8:30 AM - 11:00 AM</td>
+                    <td>Grade 7</td>
+                    <td>Hall & Online</td>
+                </tr>
+                <tr>
+                    <td><strong>Monday</strong></td>
+                    <td>8:30 AM - 11:00 AM</td>
+                    <td>Grade 6</td>
+                    <td>Hall & Online</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="payment">
+        <h2>3. Online Class Fee Payment</h2>
+         <div class="payment-method">
+            <h3>Pay Monthly Class / Seminar Fee</h3>
+            <div class="payment-form">
+                <div class="payment-section">
+                    <input type="text" id="pay-student" placeholder="Student Name" required>
+                    <select id="pay-course" required>
+                        <option value="Grade 11">Grade 11</option>
+                        <option value="Grade 10">Grade 10</option>
+                        <option value="Grade 9">Grade 9</option>
+                        <option value="Grade 8">Grade 8</option>
+                        <option value="Grade 7">Grade 7</option>
+                        <option value="Grade 6">Grade 6</option>
+                    </select>
+                    <input type="text" id="pay-month" placeholder="Month (e.g., December 2026)" required>
+                    <input type="text" id="pay-amount" placeholder="Amount (e.g., LKR 3,500)" required>
+                </div>
+                <button type="submit" id="pay-btn" class="btn-primary">Submit Payment</button>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 IMATHS Sri Lanka - G.C.E. O/L Mathematics Academy. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
