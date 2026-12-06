@@ -36,7 +36,7 @@ body {
     z-index: 100;
 }
 
-.logo-link {
+.logo {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -44,28 +44,30 @@ body {
     color: #FFFFFF;
 }
 
-.logo-badge {
-    background-color: #FFFFFF;
-    padding: 5px 12px;
-    border-radius: 6px;
+.logo-icon {
+    height: 45px;
+    width: auto;
+    object-fit: contain;
+}
+
+.logo-text {
     display: flex;
-    align-items: center;
-    gap: 6px;
+    flex-direction: column;
+    line-height: 1.2;
 }
 
-.logo-badge span {
-    color: #111111;
-    font-weight: 900;
-    font-size: 22px;
+.logo-text strong {
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 800;
     letter-spacing: 1px;
-    font-style: italic;
 }
 
-.logo-tagline {
+.logo-text small {
     font-size: 11px;
     letter-spacing: 1.5px;
-    color: var(--accent-color);
-    font-weight: 700;
+    color: #FFFFFF;
+    font-weight: 600;
 }
 
 .nav-links {
