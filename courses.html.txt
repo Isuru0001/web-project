@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes, Revisions & Seminars - IMATHS</title>
+    <link rel="stylesheet" href="courses.css">
+</head>
+<body>
+
+    <!-- Logged-In Navigation Bar -->
+    <header class="navbar">
+        <a href="dashboard.html" class="logo-link">
+            <div class="logo-badge">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#4E2A38"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+                <span>IMATHS</span>
+            </div>
+            <div class="logo-tagline">LEARN • GROW • SUCCEED</div>
+        </a>
+
+        <nav class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="courses.html" class="active">Classes & Courses</a>
+            <a href="about.html">About Us</a>
+            <a href="timetable-pay.html">Timetable & Pay</a>
+        </nav>
+
+        <a href="index.html" class="login-btn">Logout</a>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <span class="subtitle">G.C.E. ORDINARY LEVEL MATHEMATICS</span>
+        <h2>Classes, Revisions & <span>Seminars</span></h2>
+        <p>Browse our Grade 10 & 11 Theory classes, Rapid Revision batches, and Final Exam Seminars.</p>
+    </section>
+
+    <div class="container">
+        <!-- Read-Only Catalog of Classes, Revisions & Seminars -->
+        <h2 class="section-title">Available O/L Maths Programs</h2>
+        <div class="grid-3" id="courses-list"></div>
+
+        <!-- Member 2 CRUD: Student Registration Form -->
+        <h2 class="section-title" style="margin-top: 26px;">Register for a Class, Revision, or Seminar</h2>
+        <div class="form-box" id="enroll-box">
+            <h3 id="form-heading">Student Class Registration</h3>
+            <form id="enroll-form">
+                <input type="hidden" id="edit-index" value="-1">
+                <div class="form-grid">
+                    <input type="text" id="student-name" placeholder="Student Full Name" required>
+                    <input type="text" id="student-phone" placeholder="Phone Number (e.g., 077 123 4567)" required>
+                    <select id="selected-course" required></select>
+                </div>
+                <button type="submit" id="submit-btn" class="btn-primary">Confirm Registration</button>
+                <button type="button" id="cancel-btn" class="btn-edit" onclick="resetForm()" style="display: none;">Cancel</button>
+            </form>
+        </div>
+
+        <!-- Student's Registered Classes List -->
+        <h2 class="section-title">My Registered Classes & Seminars</h2>
+        <div id="my-enrollments"></div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 IMATHS Sri Lanka - G.C.E. O/L Mathematics Academy. All Rights Reserved.</p>
+    </footer>
+
+    <script src="courses.js"></script>
+</body>
+</html>
