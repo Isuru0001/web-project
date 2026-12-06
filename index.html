@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<HTML>
+    <head>
+        <title>
+            Tuition Website- Home page
+        </title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="CSS/home_style.css">
+    </head>
+    <body>
+
+<!--navigation bar-->
+<header class="navbar">
+    <a href="#home" class="logo">
+         <img class="logo-icon" src= 'images/imathslog.jpeg';>
+        <span class="logo-text">
+            <strong> IMATHS.LK </strong>
+            <small> LEARN • GROW • SUCCEED </small>
+        </span>
+    </a>
+
+    <nav class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#courses">Courses</a>
+        <a href="#results">Results</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="btnlogin">Student Login</button>
+</header>
+
+<!--Home Section-->
+<section id="home" class="home">  
+
+<div class="background-image" style="background-image: url('images/classroom.jpg');"> </div>
+<div class="background-image" style="background-image: url('images/books.jpg');"> </div>
+<div class="background-image" style="background-image: url('images/classroom2.jpg');"> </div>
+
+<div class="content">
+    <p class="welcome-text"> WELCOME TO IMATHS.LK </p>
+    <h1> Learn Today. <br><span> Lead Tomorrow.</span></h1>
+    <p class="description">Building strong mathematical foundations, exam confidence, and A-grade results for Sri Lankan G.C.E. O/L students.</p>
+
+    <div class="buttons">
+        <a href="#courses" class="btnclass">Explore Classes</a>
+        <a href="#contact" class="btncontact">Join Our Classes</a>
+    </div>
+</div>
+</section>
+<br><br>
+
+<!--About Section-->
+<section id="about" class="section-page"> 
+<h2 class="section-title">Why Choose IMATHS for G.C.E. O/L?</h2> 
+<div class="container"> 
+    <div class="card">
+        <span class="badge">Grade 10 & 11</span>
+        <h3>Complete Syllabus Coverage</h3>
+        <p>Step-by-step lessons in Algebra, Geometry, Trigonometry, and Statistics aligned with the Sri Lankan G.C.E. O/L curriculum.</p>
+    </div>
+
+    <div class="card">
+        <span class="badge">Past Papers</span>
+        <h3>10-Year Past Paper Discussions</h3>
+        <p>Timed Part I and Part II paper drills with marking scheme techniques to help students score an 'A' pass.</p>  
+    </div>
+
+    <div class="card">
+        <span class="badge">Island-Wide</span>
+        <h3>Physical & Live Online Classes</h3>
+        <p>Attend physical classes in Nugegoda or Gampaha or join live interactive Zoom sessions from anywhere in Sri Lanka.</p>
+    </div>
+</div>
+</section> 
+
+<!--Notice Board Section-->
+<section id="notices" class="section-page"> 
+<h2 class="section-title"> O/L Maths Notice Board </h2> 
+
+    <div class="form-box">
+        <h3>Post a Class Notice</h3>
+        <form class="notice-form">
+            <div class="form-group"> 
+                <input type="text" id="notice-title" placeholder="Notice Title (e.g. Grade 11 Extra Class)" required>
+                <input type="text" id="notice-date" placeholder="Date (e.g. 2023-10-15)" required>
+                <input type="text" id="notice-description" placeholder="Description (e.g. Hall A at 8.00 AM)" required>
+            </div>
+            <button type="button" id="btnpost" onclick="saveNotice()">Post Notice</button>
+        </form>
+    </div>
+
+    <div id="post-notice"></div>
+  
+</section>
+
+    <footer class="footer">
+    <p>&copy; 2026 IMATHS Sri Lanka - G.C.E. O/L Mathematics Academy. All rights reserved.</p>  
+    </footer>
+
+    <script src="JS/home_script.js"></script>
+</body>
+</HTML>
